@@ -13,6 +13,3 @@ jupyterlab
 ipykernel
 nbconvert
 pytest
-
-# installs the local xsell package (needs pyproject.toml) so notebooks and tests can import it
--e .

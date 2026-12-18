@@ -21,10 +21,10 @@ Tested with **Python 3.14.8** on Windows.
 ```bash
 python -m venv .venv
 .venv\Scripts\activate            # Windows (macOS/Linux: source .venv/bin/activate)
-pip install -r requirements.txt  # pinned versions incl. the local xsell package (via pyproject.toml)
+pip install -r requirements.txt  # pinned versions
 ```
 
-Alternatively `uv sync` uses `pyproject.toml`.
+The notebook adds `src/` to the import path itself and `pytest` finds the package via `pyproject.toml`, so the `xsell` package does not need to be installed. Optionally `pip install -e .` (run in the project folder) makes it importable everywhere. Alternatively `uv sync` uses `pyproject.toml`.
 
 The raw PKDD'99 CSV files (`account.csv`, `card.csv`, `client.csv`, `disp.csv`, `district.csv`, `loan.csv`, `order.csv`, `trans.csv`) are expected in `data/raw/`.
 
