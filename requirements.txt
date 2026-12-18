@@ -1,0 +1,18 @@
+# Tested with Python 3.14.8 on Windows (the notebook outputs were produced with these versions)
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+shap==0.54.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+
+jupyterlab
+ipykernel
+nbconvert
+pytest
+
+# installs the local xsell package (needs pyproject.toml) so notebooks and tests can import it
+-e .
